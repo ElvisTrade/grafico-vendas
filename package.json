@@ -11,12 +11,12 @@
     "@testing-library/user-event": "^7.1.2",
     "echarts": "^4.6.0",
     "echarts-for-react": "^2.0.15-beta.1",
-    "express": "^4.17.1",
+    "express": "^4.22.1",
     "express-favicon": "^2.0.1",
     "path": "^0.12.7",
     "react": "^16.13.0",
     "react-dom": "^16.13.0",
-    "react-scripts": "3.4.0"
+    "react-scripts": "5.0.1"
   },
   "scripts": {
     "start": "node server.js",
